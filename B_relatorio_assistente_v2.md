@@ -27,3 +27,22 @@ Riscos hipotéticos são não localizar o canal, não compreender uma mensagem o
 A auditoria v1 pediu: (1) registrar horários gerais da central, agora incluídos; (2) examinar norma e ressalvar a divergência de referência temporal, tratadas acima; (3) descrever suporte institucional sem inventar integração; (4) distinguir competência da CAIXA e do MTE, com canais alternativos como contexto; (5) recuperar pessoa de apoio e sistema hipotético do 2.1; e (6) cruzar etapas, camadas e riscos. Sobre os limites de competência, a CAIXA remete dúvidas de concessão e valor ao MTE; o canal 158 é uma alternativa externa, sem transferência automática comprovada. [Central 158](https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2023/marco/central-alo-trabalho-158)
 
 Para a entrevista: onde termina a jornada? Que elementos são realmente visíveis? A ajuda da pessoa de apoio é opcional? Como representar um sistema interno não confirmado? Qual risco faz sentido examinar? O que seria uma resposta suficiente? As fontes oficiais descrevem as regras e os canais anunciados, mas a configuração da central exige observação ou entrevista com seus operadores. A auditoria informou limitação ao abrir diretamente páginas da CAIXA e utilizou trechos indexados; isso deve ser considerado na verificação.
+
+## Complemento após a prévia do Autograde
+
+Este complemento foi acrescentado depois da auditoria v2 e da redação da v3, para registrar detalhes da auditoria v1 que a prévia considerou insuficientemente tratados. A auditoria v2 analisou a versão anterior deste arquivo.
+
+Em consulta em 19/12/2026 à [página de telefones da CAIXA](https://www.caixa.gov.br/atendimento/telefones-app/Paginas/default.aspx), a auditoria encontrou atendimento eletrônico 24 horas, todos os dias, e atendimento humano de segunda a sexta, das 8h às 21h, e sábado, das 10h às 16h. A opção específica para seguro-desemprego e a passagem ao atendente continuam sem observação direta.
+
+Na [Resolução CODEFAT 957/2022](https://portalfat.mte.gov.br/wp-content/uploads/2022/09/Resolucao-no-957-de-21-de-setembro-de-2022.pdf), consultada em 19/12/2026, o art. 21 descreve prazo de 67 dias de disponibilidade para saque, sujeito às condições normativas. O art. 64 identifica a CAIXA como agente pagador e prevê transferência de recursos do FAT; o art. 65 descreve emissão de documentos em lotes pelo ministério e informação dos pagamentos e não pagamentos pelo agente pagador. Esse suporte ao programa é documentado; a ligação desse fluxo à URA específica permanece desconhecida. A divergência temporal identificada na auditoria entre resolução e FAQ permanece pendente de interpretação e verificação da redação vigente.
+
+| Etapa | Ação e transição entre atores | Evidência ou lacuna | Risco e impacto possível |
+|---|---|---|---|
+| Encontrar telefone | Trabalhador consulta a orientação da CAIXA. | [D] [FAQ CAIXA](https://www.caixa.gov.br/beneficios-trabalhador/seguro-desemprego/perguntas-frequentes/Paginas/default.aspx), consulta da auditoria em 19/12/2026 por resultados indexados. | [Hipótese] Não localizar o canal pode atrasar a consulta. |
+| Ligar | Trabalhador contata a central; a CAIXA disponibiliza atendimento eletrônico. | [D] Página de telefones; menus específicos não observados. | [Hipótese] Dificuldade de ouvir ou compreender uma mensagem pode impedir avanço; seria necessário observar uma chamada. |
+| Buscar a situação | Trabalhador tenta consultar a parcela; um atendente ou sistema pode participar. | [D] FAQ indica o canal de consulta; [lacuna] transferência e acesso ao sistema não confirmados. | [Hipótese] A consulta pode não esclarecer a situação; requer verificação com usuários ou operadores. |
+| Encerrar | A central responde ou a chamada termina sem resposta. | [Escolha analítica] Ambos os desfechos foram definidos pelo estudante, sem frequência medida. | [Hipótese] Informação insuficiente pode exigir nova consulta. |
+
+As fontes institucionais documentam o que os órgãos publicam sobre o serviço e os canais; não substituem a observação de uma ligação. Os horários e regras devem ser reconferidos na versão vigente antes de uso prático.
+
+Na redação original do art. 12 da Resolução 957/2022, a primeira parcela é disponibilizada 30 dias após o requerimento, e as seguintes observam intervalos de 30 dias a partir da emissão anterior; alterações posteriores e a diferença indicada pela auditoria em relação ao FAQ precisam ser verificadas. A pessoa de apoio escolhida no exercício 2.1 participa **opcionalmente**, conforme a necessidade do trabalhador.

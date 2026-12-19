@@ -42,3 +42,17 @@ Os arts. 64 e 65 da resolução original descrevem repasses do FAT ao agente pag
 **Camadas separadas.** Em resposta à auditoria, a estrutura a ser decidida na entrevista terá cinco linhas: evidências perceptíveis, ações do cidadão, frontstage, backstage e suporte. As etapas seguem a tabela anterior. A evidência de cada célula deve ser identificada como publicada, escolhida para análise ou ainda desconhecida; uma linha de visibilidade separa frontstage e backstage. A pessoa de apoio é opcional e a conexão com um sistema de parcelas permanece hipótese.
 
 **Competências.** O [FAQ da CAIXA](https://www.caixa.gov.br/beneficios-trabalhador/seguro-desemprego/perguntas-frequentes/Paginas/default.aspx) é a fonte da orientação de procurar o MTE para dúvidas sobre concessão e valor; a [página do 158](https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2023/marco/central-alo-trabalho-158) documenta esse canal. A jornada principal escolhida continua encerrando na ligação à CAIXA, sem supor transferência automática.
+
+## Matriz preliminar das cinco camadas por etapa
+
+Em resposta ao pedido da segunda auditoria, esta matriz separa efetivamente as camadas para as cinco etapas da pesquisa, sem atribuir realidade observada às hipóteses. As fontes documentais foram consultadas em **19/12/2026**; a auditoria registrou que algumas páginas da CAIXA só puderam ser lidas por trechos indexados. Legenda: D = informação institucional documentada; E = escolha analítica do percurso; ? = informação a verificar por observação ou entrevista.
+
+| Camada | 1. Dúvida | 2. Canal | 3. Ligação | 4. Consulta | 5. Encerramento |
+|---|---|---|---|---|---|
+| Evidência perceptível | E: necessidade do trabalhador | D: orientação publicada | E: telefone e áudio | ?: mensagem específica | E: resposta ou ausência |
+| Ações do cidadão | E: quer saber da parcela | E: consulta página | E: liga | E: busca informação | E: escuta ou encerra |
+| Frontstage | — | D: página da CAIXA | D: atendimento eletrônico geral | ?: opções e eventual atendente | ?: resposta específica |
+| Backstage | — | ?: manutenção da orientação | ?: operação da chamada | ?: consulta interna de dados | ?: tratamento interno |
+| Suporte | D: MTE e CAIXA no programa | D: canal institucional divulgado | ?: suporte técnico específico | D: processamento institucional; conexão com URA desconhecida | ?: suporte à resolução |
+
+O blueprint construído depois da entrevista detalha essas células a partir das decisões do estudante. A matriz acima é a pesquisa preliminar e suas células marcadas com interrogação seguem abertas; ela não prova que ocorreu determinada ação em uma chamada.
