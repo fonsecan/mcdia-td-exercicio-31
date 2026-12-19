@@ -56,3 +56,20 @@ Em resposta ao pedido da segunda auditoria, esta matriz separa efetivamente as c
 | Suporte | D: MTE e CAIXA no programa | D: canal institucional divulgado | ?: suporte técnico específico | D: processamento institucional; conexão com URA desconhecida | ?: suporte à resolução |
 
 O blueprint construído depois da entrevista detalha essas células a partir das decisões do estudante. A matriz acima é a pesquisa preliminar e suas células marcadas com interrogação seguem abertas; ela não prova que ocorreu determinada ação em uma chamada.
+
+## Atores das transições e questões abertas
+
+A segunda auditoria pediu identificar os atores de cada transição. Este quadro usa as etapas da pesquisa e distingue conexões documentadas de possibilidades ainda não observadas; as decisões finais do estudante constam da entrevista e do blueprint.
+
+| Transição entre etapas | Atores ou elementos | Relação e situação da evidência |
+|---|---|---|
+| Dúvida → localização do canal | Trabalhador → página da CAIXA | O trabalhador escolhe buscar a orientação na página; a CAIXA publica o canal. A ação de uma pessoa específica é uma escolha do recorte. |
+| Localização → ligação | Trabalhador → Atendimento CAIXA Cidadão | O trabalhador usa o telefone divulgado; a ligação individual não foi observada. |
+| Ligação → consulta | Trabalhador ↔ atendimento eletrônico / URA | Há atendimento eletrônico geral divulgado. Menu, autenticação e caminho da consulta de parcela permanecem a confirmar. |
+| Consulta → eventual atendimento humano | URA → atendente humano | A central anuncia atendimento humano; transferência nesta opção específica é hipótese a confirmar. |
+| Consulta → eventual informação de parcela | URA ou atendente → sistema de informações | Existência, identidade e integração do sistema na chamada são hipóteses a confirmar. |
+| Consulta → encerramento | Atendimento → trabalhador | A ligação pode terminar com resposta ou sem resposta; o conteúdo de uma ligação real não foi observado. |
+| Compreensão da resposta | Pessoa de apoio → trabalhador | Ajuda opcional escolhida pelo estudante; não é uma etapa obrigatória. |
+| Suporte institucional ao benefício | MTE ↔ CAIXA como agente pagador | A resolução descreve responsabilidades e informação sobre pagamentos; a ligação direta desse fluxo à URA continua em aberto. |
+
+Fontes para os vínculos documentados: [FAQ CAIXA](https://www.caixa.gov.br/beneficios-trabalhador/seguro-desemprego/perguntas-frequentes/Paginas/default.aspx), [telefones CAIXA](https://www.caixa.gov.br/atendimento/telefones-app/Paginas/default.aspx) e [Resolução CODEFAT 957/2022, arts. 64 e 65](https://portalfat.mte.gov.br/wp-content/uploads/2022/09/Resolucao-no-957-de-21-de-setembro-de-2022.pdf). Fontes consultadas em 19/12/2026, com a limitação de acesso às páginas CAIXA registrada na auditoria.
