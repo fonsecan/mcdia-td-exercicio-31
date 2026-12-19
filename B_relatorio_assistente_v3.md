@@ -73,3 +73,7 @@ A segunda auditoria pediu identificar os atores de cada transição. Este quadro
 | Suporte institucional ao benefício | MTE ↔ CAIXA como agente pagador | A resolução descreve responsabilidades e informação sobre pagamentos; a ligação direta desse fluxo à URA continua em aberto. |
 
 Fontes para os vínculos documentados: [FAQ CAIXA](https://www.caixa.gov.br/beneficios-trabalhador/seguro-desemprego/perguntas-frequentes/Paginas/default.aspx), [telefones CAIXA](https://www.caixa.gov.br/atendimento/telefones-app/Paginas/default.aspx) e [Resolução CODEFAT 957/2022, arts. 64 e 65](https://portalfat.mte.gov.br/wp-content/uploads/2022/09/Resolucao-no-957-de-21-de-setembro-de-2022.pdf). Fontes consultadas em 19/12/2026, com a limitação de acesso às páginas CAIXA registrada na auditoria.
+
+## Acessibilidade — esclarecimento da auditoria
+
+Em resposta à segunda auditoria, a CAIXA divulga atendimento para pessoas surdas ou com deficiência auditiva e uma opção de interpretação em Libras por outro meio. A existência dessas opções gerais não comprova que atendam à consulta específica de uma parcela. A acessibilidade do percurso completo pelo 0800, incluindo o conteúdo e a navegação da URA de seguro-desemprego, permanece desconhecida e precisa de observação ou confirmação junto à CAIXA. [Telefones e canais CAIXA](https://www.caixa.gov.br/atendimento/telefones-app/Paginas/default.aspx)
