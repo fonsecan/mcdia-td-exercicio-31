@@ -46,3 +46,29 @@ Na [Resolução CODEFAT 957/2022](https://portalfat.mte.gov.br/wp-content/upload
 As fontes institucionais documentam o que os órgãos publicam sobre o serviço e os canais; não substituem a observação de uma ligação. Os horários e regras devem ser reconferidos na versão vigente antes de uso prático.
 
 Na redação original do art. 12 da Resolução 957/2022, a primeira parcela é disponibilizada 30 dias após o requerimento, e as seguintes observam intervalos de 30 dias a partir da emissão anterior; alterações posteriores e a diferença indicada pela auditoria em relação ao FAQ precisam ser verificadas. A pessoa de apoio escolhida no exercício 2.1 participa **opcionalmente**, conforme a necessidade do trabalhador.
+
+## Fontes, data e seções consultadas
+
+A data comum de consulta das fontes desta pesquisa e da auditoria é **19/12/2026**. A CAIXA foi verificada pela auditoria em trechos indexados quando a abertura direta falhou; a norma e a carta gov.br foram recuperadas diretamente. A indicação de seção abaixo permite localizar a afirmação, sem presumir que a fonte descreva a operação interna da URA.
+
+| Fonte | Seção pertinente | Uso e limite |
+|---|---|---|
+| [Serviço de seguro-desemprego no gov.br](https://www.gov.br/pt-br/servicos/solicitar-o-seguro-desemprego) | Etapas “Solicitar”, “Acompanhar a liberação” e “Receber”; identificação do órgão responsável. | Canais e responsabilidades divulgados para o serviço; não descreve uma ligação à CAIXA. |
+| [FAQ da CAIXA](https://www.caixa.gov.br/beneficios-trabalhador/seguro-desemprego/perguntas-frequentes/Paginas/default.aspx) | Perguntas sobre acompanhamento da parcela, concessão e valor. | Identifica o canal e distingue atribuições; detalhes da navegação telefônica continuam abertos. |
+| [Telefones da CAIXA](https://www.caixa.gov.br/atendimento/telefones-app/Paginas/default.aspx) | Atendimento CAIXA Cidadão e horários. | Disponibilidade geral anunciada; opção específica do seguro-desemprego ainda não foi observada. |
+| [Resolução CODEFAT 957/2022, texto original](https://portalfat.mte.gov.br/wp-content/uploads/2022/09/Resolucao-no-957-de-21-de-setembro-de-2022.pdf) | Arts. 12, 21, 64 e 65. | Regras temporais e suporte institucional; a redação vigente e a aparente divergência com o FAQ exigem confirmação. |
+| [Central Alô Trabalho 158](https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2023/marco/central-alo-trabalho-158) | Descrição do atendimento e assuntos atendidos. | Canal do MTE para informações; não comprova transferência a partir da CAIXA. |
+
+## Cruzamento de etapas com as cinco camadas
+
+Este quadro completa a solicitação da auditoria v1. **D** indica informação institucional documentada, **E** uma escolha analítica do percurso e **?** uma lacuna não observada. As três linhas divisórias separam ações do cidadão e frontstage, frontstage e backstage, e backstage e suporte, respectivamente.
+
+| Camada / etapa | 1. Dúvida | 2. Localiza canal | 3. Liga | 4. Consulta parcela | 5. Encerra |
+|---|---|---|---|---|---|
+| Evidências perceptíveis | E: necessidade informada | D: página oficial | E: telefone e áudio | ?: mensagem específica | E: resposta ou ausência |
+| Ações do cidadão | E: busca data | E: consulta página | E: faz ligação | E: solicita informação | E: escuta ou encerra; apoio opcional |
+| Frontstage | — | D: página da CAIXA | D: atendimento eletrônico geral | ?: opções específicas e eventual atendente | ?: conteúdo da resposta |
+| Backstage | — | ?: manutenção da orientação | ?: operação da chamada | ?: consulta interna e sistema usado | ?: registro interno |
+| Processos de suporte | D: competências institucionais do benefício | D: canais oficiais divulgados | ?: suporte técnico específico | D: regras do MTE e papel pagador da CAIXA; vínculo com URA desconhecido | ?: suporte à consulta não resolvida |
+
+A tabela contém hipóteses e lacunas a investigar, não uma descrição observada de todos os contatos. O documento final da atividade e o blueprint podem atualizar este quadro segundo as decisões do estudante, mantendo a distinção entre documento, escolha e hipótese.
